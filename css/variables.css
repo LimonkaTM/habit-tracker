@@ -1,0 +1,17 @@
+:root {
+  --white: #FFFFFF;
+  --bg: #EFEFEF;
+  --orange: #FFA43C;
+  --red: #CF2900;
+  --red_mid: #B22400;
+  --red_max: #8F1D00;
+  --green: #008F11;
+  --green_mid: #006C0D;
+  --green_max: #004108;
+  --grey_low: #CFCFCF;
+  --gray_mid: #404040;
+  --black_main: #242424;
+  --black_mid: #1D1D1D;
+  --black_max: #000000;
+  --bg_opct: rgba(0,0,0,0.3);
+}
